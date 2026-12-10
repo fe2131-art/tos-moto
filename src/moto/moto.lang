@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Moto TOS 7 Docker application.
+# File name MUST be: moto.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto 是在您的 TerraMaster NAS 单个容器中运行的 AWS API 模拟服务器，用于测试，基于官方 motoserver/moto Docker Hub 镜像打包（Apache-2.0）。将 AWS SDK 或 CLI 的端点指向此应用并使用任意虚拟凭据即可；仪表板位于 /moto-api/。无需外部数据库，所有模拟资源仅保存在内存中，容器重启或调用重置 API 后即消失。它不是真正的 AWS，请勿放入真实数据或真实 AWS 凭据。完全没有身份验证：任何能访问该端口的人都可调用模拟 API、打开仪表板并重置全部状态。连接使用未加密的 HTTP，因此仅在可信局域网中使用，切勿暴露到互联网。首次下载约 107 MB。"
+
+[zh-hk]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto 是在您的 TerraMaster NAS 單個容器中運行的 AWS API 模擬伺服器，用於測試，基於官方 motoserver/moto Docker Hub 映像打包（Apache-2.0）。將 AWS SDK 或 CLI 的端點指向此應用程式並使用任意虛擬憑據即可；儀表板位於 /moto-api/。無需外部資料庫，所有模擬資源僅保存在記憶體中，容器重啟或呼叫重置 API 後即消失。它不是真正的 AWS，請勿放入真實資料或真實 AWS 憑據。完全沒有身分驗證：任何能存取該連接埠的人都可呼叫模擬 API、開啟儀表板並重置全部狀態。連線使用未加密的 HTTP，因此僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 107 MB。"
+
+[en-us]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto is a mock server for the AWS APIs for testing, in a single container on your TerraMaster NAS, packaged from the official motoserver/moto Docker Hub image (Apache-2.0). Point your AWS SDK or CLI endpoint at this app and use any dummy credentials; the dashboard is at /moto-api/. No external database is needed: every mocked resource is kept in memory only and is lost when the container restarts or the reset API is called. It is not real AWS, so never put real data or real AWS credentials into it. There is no authentication at all: anyone who can reach the port can call the mocked APIs, open the dashboard and reset all state. Connections use unencrypted HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 107 MB."
+
+[ko-kr]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto는 테스트용 AWS API 모의 서버로, TerraMaster NAS의 단일 컨테이너에서 실행되며 공식 motoserver/moto Docker Hub 이미지(Apache-2.0)로 패키징되었습니다. AWS SDK 또는 CLI 엔드포인트를 이 앱으로 지정하고 임의의 더미 자격 증명을 사용하세요. 대시보드는 /moto-api/ 에 있습니다. 외부 데이터베이스가 필요 없으며 모든 모의 리소스는 메모리에만 보관되어 컨테이너 재시작이나 리셋 API 호출 시 사라집니다. 실제 AWS가 아니므로 실제 데이터나 실제 AWS 자격 증명을 넣지 마세요. 인증이 전혀 없어 포트에 접근할 수 있는 누구나 모의 API를 호출하고 대시보드를 열고 전체 상태를 리셋할 수 있습니다. 연결은 암호화되지 않은 HTTP를 사용하므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마세요. 첫 다운로드 약 107 MB."
+
+[ja-jp]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto はテスト用の AWS API モックサーバで、TerraMaster NAS の単一コンテナで動作し、公式 motoserver/moto Docker Hub イメージ（Apache-2.0）からパッケージングされています。AWS SDK や CLI のエンドポイントをこのアプリに向け、任意のダミー認証情報を使ってください。ダッシュボードは /moto-api/ です。外部データベースは不要で、モックリソースはすべてメモリ内にのみ保持され、コンテナ再起動やリセット API 呼び出しで消えます。本物の AWS ではないため、実データや本物の AWS 認証情報を入れないでください。認証は一切なく、ポートに到達できる人は誰でもモック API の呼び出し、ダッシュボード表示、全状態のリセットができます。接続は暗号化なしの HTTP のため、信頼できる LAN のみで使い、インターネットに公開しないでください。初回ダウンロード約 107 MB。"
+
+[de-de]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto ist ein Mock-Server für die AWS-APIs zum Testen, in einem einzigen Container auf Ihrem TerraMaster NAS, gepackt aus dem offiziellen motoserver/moto Docker Hub Image (Apache-2.0). Richten Sie den Endpunkt Ihres AWS SDK oder Ihrer CLI auf diese App und verwenden Sie beliebige Dummy-Zugangsdaten; das Dashboard liegt unter /moto-api/. Keine externe Datenbank nötig: Alle gemockten Ressourcen liegen nur im Speicher und gehen beim Neustart des Containers oder beim Aufruf der Reset-API verloren. Es ist kein echtes AWS, legen Sie also niemals echte Daten oder echte AWS-Zugangsdaten hinein. Es gibt keinerlei Authentifizierung: Jeder, der den Port erreicht, kann die gemockten APIs aufrufen, das Dashboard öffnen und den gesamten Zustand zurücksetzen. Verbindungen nutzen unverschlüsseltes HTTP, nutzen Sie es daher nur im vertrauenswürdigen LAN und stellen Sie es niemals ins Internet. Erster Download ca. 107 MB."
+
+[fr-fr]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto est un serveur de simulation des API AWS pour les tests, dans un seul conteneur sur votre NAS TerraMaster, empaqueté depuis l'image Docker Hub officielle motoserver/moto (Apache-2.0). Pointez le point de terminaison de votre SDK ou CLI AWS vers cette application et utilisez des identifiants factices ; le tableau de bord est à /moto-api/. Aucune base de données externe n'est nécessaire : toutes les ressources simulées sont conservées en mémoire uniquement et perdues au redémarrage du conteneur ou lors de l'appel de l'API de réinitialisation. Ce n'est pas le vrai AWS, n'y mettez donc jamais de vraies données ni de vrais identifiants AWS. Il n'y a aucune authentification : quiconque peut atteindre le port peut appeler les API simulées, ouvrir le tableau de bord et réinitialiser tout l'état. Les connexions utilisent HTTP non chiffré, utilisez-le donc uniquement sur un LAN de confiance et ne l'exposez jamais à internet. Premier téléchargement environ 107 Mo."
+
+[it-it]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto è un server mock delle API AWS per i test, in un singolo container sul tuo NAS TerraMaster, pacchettizzato dall'immagine Docker Hub ufficiale motoserver/moto (Apache-2.0). Punta l'endpoint del tuo SDK o CLI AWS a questa app e usa credenziali fittizie qualsiasi; la dashboard è su /moto-api/. Nessun database esterno necessario: ogni risorsa mock è conservata solo in memoria e viene persa al riavvio del container o alla chiamata dell'API di reset. Non è il vero AWS, quindi non inserirvi mai dati reali o vere credenziali AWS. Non c'è alcuna autenticazione: chiunque possa raggiungere la porta può chiamare le API mock, aprire la dashboard e azzerare tutto lo stato. Le connessioni usano HTTP non cifrato, quindi usalo solo su una LAN fidata e non esporlo mai a internet. Primo download circa 107 MB."
+
+[es-es]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto es un servidor simulado de las API de AWS para pruebas, en un solo contenedor en tu NAS TerraMaster, empaquetado desde la imagen oficial motoserver/moto de Docker Hub (Apache-2.0). Apunta el endpoint de tu SDK o CLI de AWS a esta app y usa credenciales ficticias cualesquiera; el panel está en /moto-api/. No se necesita base de datos externa: cada recurso simulado se guarda solo en memoria y se pierde al reiniciar el contenedor o al llamar a la API de reinicio. No es el AWS real, así que nunca pongas datos reales ni credenciales reales de AWS. No hay autenticación alguna: cualquiera que pueda llegar al puerto puede llamar a las API simuladas, abrir el panel y reiniciar todo el estado. Las conexiones usan HTTP sin cifrar, así que úsalo solo en una LAN de confianza y nunca lo expongas a internet. Primera descarga de unos 107 MB."
+
+[hu-hu]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "A Moto az AWS API-k tesztelésre szolgáló mock szervere egyetlen konténerben a TerraMaster NAS-odon, a hivatalos motoserver/moto Docker Hub képből csomagolva (Apache-2.0). Irányítsd az AWS SDK vagy CLI végpontját erre az alkalmazásra, és használj tetszőleges dummy hitelesítő adatokat; a műszerfal a /moto-api/ címen érhető el. Nincs szükség külső adatbázisra: minden mock erőforrás csak a memóriában él, és a konténer újraindításakor vagy a reset API hívásakor elvész. Ez nem az igazi AWS, ezért soha ne tegyél bele valódi adatokat vagy valódi AWS hitelesítő adatokat. Egyáltalán nincs hitelesítés: bárki, aki eléri a portot, hívhatja a mock API-kat, megnyithatja a műszerfalat és visszaállíthatja a teljes állapotot. A kapcsolatok titkosítatlan HTTP-t használnak, ezért csak megbízható LAN-on használd, és soha ne tedd ki az internetre. Első letöltés kb. 107 MB."
+
+[pl-pl]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto to serwer mock API AWS do testów, w jednym kontenerze na Twoim NAS TerraMaster, spakowany z oficjalnego obrazu motoserver/moto z Docker Hub (Apache-2.0). Skieruj endpoint swojego SDK lub CLI AWS na tę aplikację i używaj dowolnych fikcyjnych danych logowania; panel znajduje się pod /moto-api/. Zewnętrzna baza danych nie jest potrzebna: każdy mockowany zasób jest przechowywany wyłącznie w pamięci i znika po restarcie kontenera lub wywołaniu API resetu. To nie jest prawdziwe AWS, więc nigdy nie umieszczaj w nim prawdziwych danych ani prawdziwych danych logowania AWS. Nie ma żadnego uwierzytelniania: każdy, kto może połączyć się z portem, może wywoływać mockowane API, otwierać panel i resetować cały stan. Połączenia używają nieszyfrowanego HTTP, więc używaj go tylko w zaufanej sieci LAN i nigdy nie wystawiaj do internetu. Pierwsze pobranie około 107 MB."
+
+[tr-tr]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto, test amaçlı AWS API'leri için bir mock sunucusudur; TerraMaster NAS'ınızda tek bir kapsayıcıda çalışır ve resmi motoserver/moto Docker Hub imajından paketlenmiştir (Apache-2.0). AWS SDK veya CLI uç noktanızı bu uygulamaya yönlendirin ve herhangi bir sahte kimlik bilgisi kullanın; gösterge paneli /moto-api/ adresindedir. Harici veritabanı gerekmez: mocklanan her kaynak yalnızca bellekte tutulur ve kapsayıcı yeniden başlatıldığında veya sıfırlama API'si çağrıldığında kaybolur. Gerçek AWS değildir; içine asla gerçek veri veya gerçek AWS kimlik bilgisi koymayın. Hiç kimlik doğrulama yoktur: porta erişebilen herkes mock API'leri çağırabilir, gösterge panelini açabilir ve tüm durumu sıfırlayabilir. Bağlantılar şifresiz HTTP kullanır; bu nedenle yalnızca güvenilir bir LAN'da kullanın ve asla internete açmayın. İlk indirme yaklaşık 107 MB."
+
+[ru-ru]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto — mock-сервер API AWS для тестирования в одном контейнере на вашем NAS TerraMaster, упакован из официального образа motoserver/moto с Docker Hub (Apache-2.0). Направьте конечную точку вашего AWS SDK или CLI на это приложение и используйте любые фиктивные учётные данные; панель находится по адресу /moto-api/. Внешняя база данных не нужна: каждый mock-ресурс хранится только в памяти и теряется при перезапуске контейнера или вызове API сброса. Это не настоящий AWS, поэтому никогда не помещайте в него реальные данные или настоящие учётные данные AWS. Аутентификации нет вообще: любой, кто может достичь порта, может вызывать mock-API, открывать панель и сбрасывать всё состояние. Соединения используют незашифрованный HTTP, поэтому используйте его только в доверенной LAN и никогда не открывайте в интернет. Первая загрузка около 107 МБ."
+
+[pt-pt]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "O Moto é um servidor mock das APIs da AWS para testes, num único contentor no seu NAS TerraMaster, empacotado a partir da imagem oficial motoserver/moto do Docker Hub (Apache-2.0). Aponte o endpoint do seu SDK ou CLI da AWS para esta aplicação e use credenciais fictícias quaisquer; o painel está em /moto-api/. Não é necessária base de dados externa: cada recurso mock é mantido apenas em memória e perde-se quando o contentor reinicia ou a API de reposição é chamada. Não é a AWS real, por isso nunca coloque nele dados reais nem credenciais reais da AWS. Não há qualquer autenticação: qualquer pessoa que consiga alcançar a porta pode chamar as APIs mock, abrir o painel e repor todo o estado. As ligações usam HTTP sem encriptação, por isso use-o apenas numa LAN de confiança e nunca o exponha à internet. Primeira transferência de cerca de 107 MB."
+
+[cs-cz]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto je mock server API AWS pro testování v jediném kontejneru na vašem NAS TerraMaster, zabalený z oficiálního obrazu motoserver/moto z Docker Hub (Apache-2.0). Nasměrujte endpoint svého AWS SDK nebo CLI na tuto aplikaci a použijte libovolné fiktivní přihlašovací údaje; ovládací panel je na /moto-api/. Externí databáze není potřeba: každý mockovaný prostředek je uložen pouze v paměti a ztratí se při restartu kontejneru nebo volání reset API. Není to skutečné AWS, takže do něj nikdy nevkládejte skutečná data ani skutečné přihlašovací údaje AWS. Neexistuje žádná autentizace: kdokoli, kdo se dostane na port, může volat mockovaná API, otevřít panel a resetovat celý stav. Připojení používají nešifrované HTTP, používejte jej tedy pouze v důvěryhodné LAN a nikdy jej nevystavujte internetu. První stažení asi 107 MB."
+
+[da-dk]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto er en mock-server til AWS-API'erne til test, i en enkelt container på din TerraMaster NAS, pakket fra det officielle motoserver/moto Docker Hub-image (Apache-2.0). Ret dit AWS SDK- eller CLI-endpoint mod denne app, og brug vilkårlige dummy-legitimationsoplysninger; dashboardet er på /moto-api/. Ingen ekstern database er nødvendig: hver mockede ressource gemmes kun i hukommelsen og går tabt, når containeren genstartes, eller reset-API'et kaldes. Det er ikke det rigtige AWS, så læg aldrig rigtige data eller rigtige AWS-legitimationsoplysninger i det. Der er slet ingen godkendelse: enhver, der kan nå porten, kan kalde de mockede API'er, åbne dashboardet og nulstille hele tilstanden. Forbindelser bruger ukrypteret HTTP, så brug det kun på et betroet LAN, og udstil det aldrig på internettet. Første download ca. 107 MB."
+
+[nl-nl]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto is een mockserver voor de AWS-API's om te testen, in één container op uw TerraMaster NAS, verpakt vanuit de officiële motoserver/moto Docker Hub-image (Apache-2.0). Richt het endpoint van uw AWS SDK of CLI op deze app en gebruik willekeurige dummy-inloggegevens; het dashboard staat op /moto-api/. Er is geen externe database nodig: elke gemockte resource wordt alleen in het geheugen bewaard en gaat verloren wanneer de container herstart of de reset-API wordt aangeroepen. Het is niet de echte AWS, zet er dus nooit echte gegevens of echte AWS-inloggegevens in. Er is helemaal geen authenticatie: iedereen die de poort kan bereiken, kan de gemockte API's aanroepen, het dashboard openen en de volledige staat resetten. Verbindingen gebruiken onversleuteld HTTP, gebruik het dus alleen op een vertrouwd LAN en stel het nooit bloot aan internet. Eerste download ongeveer 107 MB."
+
+[nb-no]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto er en mock-server for AWS-API-ene til testing, i én container på din TerraMaster NAS, pakket fra det offisielle motoserver/moto Docker Hub-bildet (Apache-2.0). Rett AWS SDK- eller CLI-endepunktet mot denne appen og bruk vilkårlige dummy-legitimasjoner; dashbordet er på /moto-api/. Ingen ekstern database er nødvendig: hver mocket ressurs lagres bare i minnet og går tapt når containeren startes på nytt eller reset-API-et kalles. Det er ikke ekte AWS, så legg aldri ekte data eller ekte AWS-legitimasjoner i den. Det finnes ingen autentisering i det hele tatt: alle som kan nå porten, kan kalle de mockede API-ene, åpne dashbordet og nullstille hele tilstanden. Tilkoblinger bruker ukryptert HTTP, så bruk den bare på et betrodd LAN og eksponer den aldri mot internett. Første nedlasting ca. 107 MB."
+
+[sv-se]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto är en mockserver för AWS-API:erna för testning, i en enda container på din TerraMaster NAS, paketerad från den officiella motoserver/moto Docker Hub-avbilden (Apache-2.0). Rikta din AWS SDK- eller CLI-slutpunkt mot den här appen och använd valfria dummy-inloggningsuppgifter; instrumentpanelen finns på /moto-api/. Ingen extern databas behövs: varje mockad resurs lagras endast i minnet och går förlorad när containern startas om eller reset-API:t anropas. Det är inte riktiga AWS, så lägg aldrig riktiga data eller riktiga AWS-inloggningsuppgifter i den. Det finns ingen autentisering alls: alla som kan nå porten kan anropa de mockade API:erna, öppna instrumentpanelen och återställa hela tillståndet. Anslutningar använder okrypterad HTTP, så använd den bara på ett betrott LAN och exponera den aldrig mot internet. Första nedladdningen ca 107 MB."
+
+[el-gr]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Το Moto είναι ένας mock διακομιστής για τα API της AWS για δοκιμές, σε ένα μόνο container στο TerraMaster NAS σας, συσκευασμένος από την επίσημη εικόνα motoserver/moto του Docker Hub (Apache-2.0). Στρέψτε το endpoint του AWS SDK ή CLI σας σε αυτήν την εφαρμογή και χρησιμοποιήστε οποιαδήποτε εικονικά διαπιστευτήρια· ο πίνακας ελέγχου βρίσκεται στο /moto-api/. Δεν χρειάζεται εξωτερική βάση δεδομένων: κάθε mock πόρος διατηρείται μόνο στη μνήμη και χάνεται όταν το container επανεκκινείται ή καλείται το API επαναφοράς. Δεν είναι το πραγματικό AWS, οπότε μην βάζετε ποτέ πραγματικά δεδομένα ή πραγματικά διαπιστευτήρια AWS. Δεν υπάρχει καμία πιστοποίηση: όποιος μπορεί να φτάσει στη θύρα μπορεί να καλέσει τα mock API, να ανοίξει τον πίνακα ελέγχου και να επαναφέρει όλη την κατάσταση. Οι συνδέσεις χρησιμοποιούν μη κρυπτογραφημένο HTTP, οπότε χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε ποτέ στο διαδίκτυο. Πρώτη λήψη περίπου 107 MB."
+
+[ro-ro]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto este un server mock pentru API-urile AWS, pentru testare, într-un singur container pe NAS-ul dvs. TerraMaster, împachetat din imaginea oficială motoserver/moto de pe Docker Hub (Apache-2.0). Îndreptați endpointul SDK-ului sau CLI-ului AWS către această aplicație și folosiți orice credențiale fictive; tabloul de bord este la /moto-api/. Nu este necesară o bază de date externă: fiecare resursă mock este păstrată doar în memorie și se pierde când containerul repornește sau când este apelat API-ul de resetare. Nu este AWS real, așa că nu puneți niciodată în el date reale sau credențiale AWS reale. Nu există nicio autentificare: oricine poate ajunge la port poate apela API-urile mock, poate deschide tabloul de bord și poate reseta întreaga stare. Conexiunile folosesc HTTP necriptat, așa că folosiți-l doar într-un LAN de încredere și nu-l expuneți niciodată la internet. Prima descărcare circa 107 MB."
+
+[th-th]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto คือเซิร์ฟเวอร์จำลอง (mock) ของ AWS API สำหรับการทดสอบ ในคอนเทนเนอร์เดียวบน TerraMaster NAS ของคุณ แพ็กจากอิมเมจทางการ motoserver/moto บน Docker Hub (Apache-2.0) ชี้ endpoint ของ AWS SDK หรือ CLI มาที่แอปนี้และใช้ข้อมูลรับรองจำลองใดก็ได้ แดชบอร์ดอยู่ที่ /moto-api/ ไม่ต้องใช้ฐานข้อมูลภายนอก ทรัพยากรจำลองทั้งหมดเก็บไว้ในหน่วยความจำเท่านั้น และจะหายไปเมื่อคอนเทนเนอร์รีสตาร์ทหรือมีการเรียก reset API นี่ไม่ใช่ AWS จริง จึงอย่าใส่ข้อมูลจริงหรือข้อมูลรับรอง AWS จริงลงไป ไม่มีการยืนยันตัวตนเลย ใครก็ตามที่เข้าถึงพอร์ตได้สามารถเรียก API จำลอง เปิดแดชบอร์ด และรีเซ็ตสถานะทั้งหมดได้ การเชื่อมต่อใช้ HTTP ที่ไม่เข้ารหัส จึงใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น และอย่าเปิดสู่อินเทอร์เน็ตเด็ดขาด ดาวน์โหลดครั้งแรกประมาณ 107 MB"
+
+[vi-vn]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto là máy chủ mock cho các API của AWS để kiểm thử, trong một container duy nhất trên NAS TerraMaster của bạn, đóng gói từ image chính thức motoserver/moto trên Docker Hub (Apache-2.0). Trỏ endpoint của AWS SDK hoặc CLI của bạn tới ứng dụng này và dùng thông tin xác thực giả bất kỳ; bảng điều khiển ở /moto-api/. Không cần cơ sở dữ liệu bên ngoài: mọi tài nguyên mock chỉ được giữ trong bộ nhớ và sẽ mất khi container khởi động lại hoặc API reset được gọi. Đây không phải AWS thật, vì vậy đừng bao giờ đưa dữ liệu thật hoặc thông tin xác thực AWS thật vào. Hoàn toàn không có xác thực: bất kỳ ai truy cập được cổng đều có thể gọi các API mock, mở bảng điều khiển và đặt lại toàn bộ trạng thái. Kết nối dùng HTTP không mã hóa, vì vậy chỉ dùng trên LAN đáng tin cậy và không bao giờ phơi ra internet. Lần tải đầu tiên khoảng 107 MB."
+
+[id-id]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto adalah server mock untuk API AWS untuk pengujian, dalam satu kontainer di NAS TerraMaster Anda, dikemas dari image resmi motoserver/moto di Docker Hub (Apache-2.0). Arahkan endpoint AWS SDK atau CLI Anda ke aplikasi ini dan gunakan kredensial dummy apa pun; dasbor ada di /moto-api/. Tidak perlu basis data eksternal: setiap sumber daya mock hanya disimpan di memori dan hilang saat kontainer dimulai ulang atau API reset dipanggil. Ini bukan AWS sungguhan, jadi jangan pernah memasukkan data asli atau kredensial AWS asli ke dalamnya. Tidak ada autentikasi sama sekali: siapa pun yang dapat mencapai port dapat memanggil API mock, membuka dasbor, dan mereset seluruh status. Koneksi menggunakan HTTP tanpa enkripsi, jadi gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 107 MB."
+
+[ar-sa]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto هو خادم محاكاة (mock) لواجهات AWS API للاختبار، في حاوية واحدة على جهاز TerraMaster NAS الخاص بك، مُجمَّع من صورة motoserver/moto الرسمية على Docker Hub (Apache-2.0). وجّه نقطة نهاية AWS SDK أو CLI إلى هذا التطبيق واستخدم أي بيانات اعتماد وهمية؛ لوحة المعلومات على /moto-api/. لا حاجة لقاعدة بيانات خارجية: كل مورد مُحاكى يُحفظ في الذاكرة فقط ويُفقد عند إعادة تشغيل الحاوية أو استدعاء API إعادة التعيين. إنه ليس AWS الحقيقي، فلا تضع فيه أبدًا بيانات حقيقية أو بيانات اعتماد AWS حقيقية. لا توجد أي مصادقة: أي شخص يصل إلى المنفذ يمكنه استدعاء واجهات API المُحاكاة وفتح لوحة المعلومات وإعادة تعيين الحالة بالكامل. تستخدم الاتصالات HTTP غير مشفر، لذا استخدمه فقط على شبكة LAN موثوقة ولا تعرّضه للإنترنت أبدًا. التنزيل الأول حوالي 107 MB."
+
+[he-il]
+name = "Moto"
+auth = "__PUBLISHER__"
+descript = "Moto הוא שרת mock ל-API של AWS לצורכי בדיקה, במכולה אחת על ה-TerraMaster NAS שלך, ארוז מהתמונה הרשמית motoserver/moto ב-Docker Hub (Apache-2.0). כוון את נקודת הקצה של AWS SDK או CLI לאפליקציה זו והשתמש בפרטי כניסה דמה כלשהם; לוח המחוונים נמצא ב-/moto-api/. אין צורך במסד נתונים חיצוני: כל משאב mock נשמר בזיכרון בלבד ואובד כאשר המכולה מופעלת מחדש או כאשר נקרא reset API. זהו אינו AWS אמיתי, לכן לעולם אל תשים בו נתונים אמיתיים או פרטי כניסה אמיתיים של AWS. אין אימות כלל: כל מי שיכול להגיע לפורט יכול לקרוא ל-API ה-mock, לפתוח את לוח המחוונים ולאפס את כל המצב. החיבורים משתמשים ב-HTTP לא מוצפן, לכן השתמש בו רק ב-LAN מהימן ולעולם אל תחשוף אותו לאינטרנט. הורדה ראשונה כ-107 MB."

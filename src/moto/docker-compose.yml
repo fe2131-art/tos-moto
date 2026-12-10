@@ -1,0 +1,74 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Moto image (motoserver/moto on
+    # Docker Hub, the project's own image),
+    # version-pinned to the 5.2.7 tag for amd64
+    # and arm64 (verified from the registry
+    # index), not latest. Moto is a mock of the
+    # AWS APIs for testing: AWS SDKs and CLIs
+    # pointed at this one HTTP port create fake
+    # buckets, queues, tables and more, and the
+    # dashboard at /moto-api/ shows and resets
+    # that state, all in a single container.
+    # This is the Apache-2.0 open-source server;
+    # it is not Amazon Web Services and no real
+    # AWS account is involved.
+    image: motoserver/moto:5.2.7
+    container_name: __APP_ID__
+    restart: unless-stopped
+    # No volumes are mounted on purpose. Moto
+    # keeps every mocked resource in memory
+    # only: state is lost when the container
+    # restarts and whenever the reset API is
+    # called, so there is no database or data
+    # folder to persist (same stateless shape
+    # as the Swagger UI package). This
+    # non-persistence is disclosed in the
+    # .lang in all 26 languages.
+    # HTTP port only (5000 inside the
+    # container): the mocked AWS APIs and the
+    # /moto-api/ dashboard are served from
+    # this one port. Point your SDK or CLI
+    # endpoint at http://<NAS address>:18217
+    # with any dummy credentials.
+    ports:
+      - "18217:5000"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # The image entrypoint is moto_server
+    # -H 0.0.0.0; pin the port explicitly to
+    # the documented default 5000.
+    command: ["-p", "5000"]
+    # There is no authentication at all and
+    # no credential is packaged: clients use
+    # dummy AWS credentials, and anyone who
+    # can reach the port can call the mocked
+    # APIs, open the dashboard and reset all
+    # state through the unauthenticated reset
+    # API. The connection is plain HTTP
+    # without encryption -- trusted LAN only,
+    # never expose it to the internet, and
+    # never put real data or real AWS
+    # credentials into it (see the .lang,
+    # disclosed in all 26 languages).
+    healthcheck:
+      # Dashboard probe with the Python
+      # interpreter baked into the image:
+      # /moto-api/ answers 200 once the server
+      # is up. Proxy variables are unset first
+      # so the probe always goes directly to
+      # loopback. Verified live: exit 0
+      # against the running server, exit 1
+      # against a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; python3 -c \"import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:5000/moto-api/', timeout=5).status == 200 else 1)\""]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18217
+    protocol: http
