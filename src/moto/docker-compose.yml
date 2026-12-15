@@ -18,6 +18,11 @@ services:
     image: motoserver/moto:5.2.7
     container_name: __APP_ID__
     restart: unless-stopped
+    # V1 fix 2026-12-14: the image declares no User
+    # (config.User empty, verified from the registry
+    # config blob). Runs as 1000:1000; stateless, so
+    # there is no data folder to chown.
+    user: "1000:1000"
     # No volumes are mounted on purpose. Moto
     # keeps every mocked resource in memory
     # only: state is lost when the container
